@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FSAE Safety Light — Munir Al Taher</title>
+  <meta name="description" content="The light on a Formula SAE car’s roll hoop that tells everyone nearby, at a glance, whether the high-voltage system is safe or live.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="project.css">
+  <script>
+    // Scale the page to the screen before anything is drawn (1440px wide = 100%).
+    document.documentElement.style.setProperty('--z', innerWidth >= 900 ? Math.max(0.62, Math.min(2.6, innerWidth / 1440)) : 1);
+  </script>
+  <script src="script.js" defer></script>
+  <script src="project.js" defer></script>
+</head>
+<body>
+<div class="page" data-project="4">
+
+  <header class="top">
+    <nav class="nav" aria-label="Main">
+      <a class="tone" href="index.html">HOME</a>
+      <a class="tone" href="air-brakes.html" aria-current="true">PROJECTS</a>
+      <a class="tone" href="about.html">ABOUT</a>
+    </nav>
+    <nav class="nav nav--right" aria-label="Contact">
+      <a class="tone" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+      <a class="tone" href="mailto:mn649811@dal.ca">CONTACT</a>
+    </nav>
+  </header>
+
+  <nav class="side" aria-label="Projects">
+    <ul>
+      <li><a class="pick tone" href="air-brakes.html" data-i="1">AIR BRAKES</a></li>
+      <li><a class="pick tone" href="keychain-camera.html" data-i="2">KEYCHAIN CAMERA</a></li>
+      <li><a class="pick tone" href="arctic-leg.html" data-i="3">ARCTIC LEG</a></li>
+      <li><a class="pick tone on" href="fsae-safety-light.html" data-i="4" aria-current="page">FSAE SAFETY LIGHT</a></li>
+      <li><a class="pick tone" href="polaris-lifeline.html" data-i="5">POLARIS LIFELINE</a></li>
+      <li><a class="pick tone" href="solar-lamp.html" data-i="6">SOLAR LAMP</a></li>
+    </ul>
+  </nav>
+
+  <section class="stage tz" data-bg="dark" aria-label="Project">
+    <div class="layer" style="background: #6F9BCF"><video src="images/air-brakes/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/keychain-camera/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/arctic-leg/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer on" style="background: #0B0C10"><video src="images/fsae-safety-light/hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" class="mid"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/polaris-lifeline/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #1A1A1C"><video src="images/solar-lamp/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="shade" aria-hidden="true"></div>
+    <a href="#problem" class="cue">SCROLL TO LEARN MORE<svg class="cue-arrow" aria-hidden="true" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M7 1V20"></path><path d="M1.5 14.5L7 20L12.5 14.5"></path></svg></a>
+    <div class="copy">
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Air Brakes</p>
+        <p class="say"><span>[noun]</span><span>[air-breyks]</span></p>
+        <p class="def">flaps that open into the airflow during flight, slowing a rocket just enough that it peaks at the altitude it was aiming for.</p>
+        <a class="open" href="air-brakes.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Keychain Camera</p>
+        <p class="say"><span>[noun]</span><span>[kee-cheyn kam-er-uh]</span></p>
+        <p class="def">a camera small enough to clip onto your keys, built to come everywhere with you and be ready the moment something is worth capturing.</p>
+        <a class="open" href="keychain-camera.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Arctic Leg</p>
+        <p class="say"><span>[noun]</span><span>[ahrk-tik leg]</span></p>
+        <p class="def">a robotic leg built to jump, flip and land on snow and ice, trained entirely in simulation.</p>
+        <a class="open" href="arctic-leg.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info on" aria-hidden="false">
+        <h1 class="ttl">FSAE Safety Light</h1>
+        <p class="say"><span>[noun]</span><span>[ef-es-ey-ee seyf-tee lahyt]</span></p>
+        <p class="def">the light on a Formula SAE car’s roll hoop that tells everyone nearby, at a glance, whether the high-voltage system is safe or live.</p>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Polaris Lifeline</p>
+        <p class="say"><span>[noun]</span><span>[puh-lair-is lahyf-lahyn]</span></p>
+        <p class="def">a map that uses machine learning and satellite data to find river ice near northern towns, so officials can warn people before a flood.</p>
+        <a class="open" href="polaris-lifeline.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Solar Lamp</p>
+        <p class="say"><span>[noun]</span><span>[soh-ler lamp]</span></p>
+        <p class="def">a lamp that soaks up sunlight during the day and gives it back at night, with no cord and no outlet needed.</p>
+        <a class="open" href="solar-lamp.html">OPEN PROJECT →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell">
+<main>
+<section id="problem" class="sx tz" aria-label="Problem" style="--bg: #F6F8FA">
+<h2 class="h">Problem</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">Why redesign a light?</h3><p class="a">For the 2027 car, the team changed the top of the roll hoop from square to round. The old light was made for a flat top, so it needed a new enclosure that follows the curve.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img loading="lazy" decoding="async" width="1200" height="902" src="images/fsae-safety-light/old-roll-cage.webp" alt="Drawing of a roll hoop with a square top"><p class="m cap">Old Roll Cage</p></div><div><img loading="lazy" decoding="async" width="1200" height="902" src="images/fsae-safety-light/new-roll-cage.webp" alt="Drawing of a roll hoop with a round top"><p class="m cap">New Roll Cage</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What does the light tell people?</h3><p class="a">Whether the car is safe to go near. Green means no faults, red means there’s a fault, and flashing amber means the high voltage is on.</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What did it have to do?</h3></div></div>
+<div class="parts" style="margin-top: 32px"><div><p class="m" style="font-weight: 700; padding-bottom: 12px">Functions</p><table class="tb"><tbody><tr><th scope="row">Hold the green, red and amber lights</th></tr><tr><th scope="row">Mount to the round roll hoop</th></tr></tbody></table></div>
+<div><p class="m" style="font-weight: 700; padding-bottom: 12px">Constraints</p><table class="tb"><tbody><tr><th scope="row">Follow the curve of the hoop</th></tr><tr><th scope="row">Meet the rules on size and brightness</th></tr><tr><th scope="row">Keep the minimum clearance above the driver</th></tr><tr><th scope="row">Keep green and red as separate lights</th></tr></tbody></table></div></div>
+</div>
+</section>
+<section class="sx tz" aria-label="Prototyping" style="--bg: #F6F8FA">
+<h2 class="h">Prototyping</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div></div></div>
+<div class="v" style="margin-top: 32px"></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Where did the design start?</h3><p class="a">With a sketch and the rulebook. The rules cover the size of the light, how bright it is and how much clearance there has to be above the driver, so there was a lot of back and forth between the rules and the design.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img loading="lazy" decoding="async" width="1564" height="1173" src="images/fsae-safety-light/sketch.webp" alt="Hand sketch of the light: a curved grey plate under the roll hoop, with a red triangle, a green triangle and a yellow lamp below them"></div><div><img loading="lazy" decoding="async" width="1580" height="1185" src="images/fsae-safety-light/old-cad.webp" alt="CAD of an older version of the plate, with two large curved openings, a rectangular opening below them and two round holes"></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">How does it go together?</h3><p class="a">Two tabs are welded to the top of the roll cage. The boards and a plate go on each side of them, and a screw and nut at each tab hold it all in place.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(1, minmax(0, 1fr))"><div class="asm"><div style="position: relative; padding-bottom: 14px"><img loading="lazy" decoding="async" width="2021" height="857" src="images/fsae-safety-light/exploded.webp" alt="The light pulled apart: the front plate with its lights, two boards, the roll hoop with its two tabs, two more boards and the back plate, with screws at one end and a nut at the other"><i aria-hidden="true" style="position: absolute; left: 36.3%; top: 90.5%; bottom: 0; width: 1px; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 36.3%; top: 90.5%; width: 7px; height: 7px; margin: -3px 0 0 -3px; border-radius: 50%; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 49.9%; top: 65.5%; bottom: 0; width: 1px; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 49.9%; top: 65.5%; width: 7px; height: 7px; margin: -3px 0 0 -3px; border-radius: 50%; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 64.6%; top: 72.5%; bottom: 0; width: 1px; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 64.6%; top: 72.5%; width: 7px; height: 7px; margin: -3px 0 0 -3px; border-radius: 50%; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 74.9%; top: 51.5%; bottom: 0; width: 1px; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 74.9%; top: 51.5%; width: 7px; height: 7px; margin: -3px 0 0 -3px; border-radius: 50%; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 91.2%; top: 65%; bottom: 0; width: 1px; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i><i aria-hidden="true" style="position: absolute; left: 91.2%; top: 65%; width: 7px; height: 7px; margin: -3px 0 0 -3px; border-radius: 50%; background: #101820; box-shadow: 0 0 0 1px #F6F8FA"></i></div><p class="m" style="position: relative; height: 34px"><span style="position: absolute; left: 36.3%; top: 6px; transform: translateX(-50%)">Plate</span><span style="position: absolute; left: 49.9%; top: 6px; transform: translateX(-50%)">Boards</span><span style="position: absolute; left: 64.6%; top: 6px; transform: translateX(-50%)">Tabs</span><span style="position: absolute; left: 74.9%; top: 6px; transform: translateX(-50%)">Boards</span><span style="position: absolute; left: 91.2%; top: 6px; transform: translateX(-50%)">Plate</span></p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Why draw the board’s shape first?</h3><p class="a">The board has to fit inside a curved enclosure. With its outline already set, my teammate could design the circuit knowing it would fit.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(1, minmax(0, 1fr))"><div class="bd"><img loading="lazy" decoding="async" width="1716" height="334" src="images/fsae-safety-light/board.webp" alt="CAD of the green circuit board: a curved strip with a wider middle and three holes"></div></div>
+</div>
+</section>
+<section class="sx tz mint" aria-label="Final design" style="--bg: #D3E7C8">
+<h2 class="h">Final design</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">What does it look like on the car?</h3></div></div>
+<div class="v pic"><img loading="lazy" decoding="async" width="1920" height="960" src="images/fsae-safety-light/on-car.jpg" alt="Render of a race car from behind, with the light mounted under the curve of its round roll hoop and its green strip lit"></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What is it made of?</h3></div></div>
+<div class="v pic lp"><img data-dark loading="lazy" decoding="async" width="1920" height="1086" src="images/fsae-safety-light/parts.jpg" alt="Close-up render of the light under the roll hoop: a pale plate with a curved green and red strip, an amber lamp and two mounting screws"><b class="nb" style="position: absolute; left: 54%; top: 45%">1</b><b class="nb" style="position: absolute; left: 33%; top: 47%">2</b><b class="nb" style="position: absolute; left: 72.5%; top: 46%">3</b><b class="nb" style="position: absolute; left: 46%; top: 76%">4</b><b class="nb" style="position: absolute; left: 22.3%; top: 61%">5</b></div>
+<div class="parts"><div><table class="tb"><tbody><tr><th scope="row"><b class="nb">1</b>Plate</th><td>3D printed PLA, curved to match the hoop</td></tr><tr><th scope="row"><b class="nb">2</b>Green strip</th><td>No faults</td></tr><tr><th scope="row"><b class="nb">3</b>Red strip</th><td>There’s a fault</td></tr></tbody></table></div>
+<div><table class="tb"><tbody><tr><th scope="row"><b class="nb">4</b>Amber lamp</th><td>High voltage is on</td></tr><tr><th scope="row"><b class="nb">5</b>Screws</th><td>Hold it to the roll hoop</td></tr></tbody></table></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">How far along is it?</h3><p class="a">It’s designed, but not built yet.</p></div></div>
+<div class="v st" style="margin-top: 32px"><table class="tb"><tbody><tr><th scope="row">Enclosure</th><td class="ok">Designed</td></tr><tr><th scope="row">Board shape</th><td class="ok">Handed over</td></tr><tr><th scope="row">Build it and mount it</th><td class="no">Not started</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What now?</h3><p class="a">We’re waiting for the mechanical team to finalize the roll cage. Then I’ll adjust the design to fit it and print the part.</p></div></div>
+</div>
+</section>
+</main>
+  </div>
+
+</div>
+
+<!-- The home page, so scrolling past the end of the project carries on into it. -->
+<section class="home" aria-label="Home">
+    <header class="top top--home">
+      <nav class="nav" aria-label="Main">
+        <a class="tk" href="index.html" aria-current="page">HOME</a>
+        <a class="tk" href="air-brakes.html">PROJECTS</a>
+        <a class="tk" href="about.html">ABOUT</a>
+      </nav>
+      <nav class="nav nav--right" aria-label="Contact">
+        <a class="tk" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="tk" href="mailto:mn649811@dal.ca">CONTACT</a>
+      </nav>
+    </header>
+
+    <div class="work">
+      <div class="strip">
+
+        <a class="card" href="air-brakes.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Air Brakes</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MATLAB</li>
+                <li class="tag tag--sw">Python</li>
+                <li class="tag tag--sw">Kalman Filters</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #8FB4DD">
+            <video src="images/air-brakes.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="keychain-camera.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Keychain Camera</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Embedded Systems</li>
+                <li class="tag tag--me">Product Design</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #E8D9A0">
+            <video src="images/keychain-camera.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="arctic-leg.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Arctic Leg</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MuJoCo</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #7D9BD6">
+            <video src="images/arctic-leg.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="fsae-safety-light.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">FSAE Safety Light</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Altium Designer</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #6E6F73">
+            <video src="images/fsae-safety-light.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="polaris-lifeline.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Polaris Lifeline</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">Machine Learning</li>
+                <li class="tag tag--sw">QGIS</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #2B3A6B">
+            <video src="images/polaris-lifeline.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="solar-lamp.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Solar Lamp</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Circuits</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo card__photo--studio">
+            <img class="card__product" src="images/solar-lamp.webp" alt="" loading="lazy">
+          </div>
+        </a>
+
+      </div>
+    </div>
+</section>
+
+</body>
+</html>

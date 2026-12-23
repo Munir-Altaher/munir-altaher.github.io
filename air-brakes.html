@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Air Brakes — Munir Al Taher</title>
+  <meta name="description" content="Flaps that open into the airflow during flight, slowing a rocket just enough that it peaks at the altitude it was aiming for.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="project.css">
+  <script>
+    // Scale the page to the screen before anything is drawn (1440px wide = 100%).
+    document.documentElement.style.setProperty('--z', innerWidth >= 900 ? Math.max(0.62, Math.min(2.6, innerWidth / 1440)) : 1);
+  </script>
+  <script src="script.js" defer></script>
+  <script src="project.js" defer></script>
+</head>
+<body>
+<div class="page" data-project="1">
+
+  <header class="top">
+    <nav class="nav" aria-label="Main">
+      <a class="tone" href="index.html">HOME</a>
+      <a class="tone" href="air-brakes.html" aria-current="page">PROJECTS</a>
+      <a class="tone" href="about.html">ABOUT</a>
+    </nav>
+    <nav class="nav nav--right" aria-label="Contact">
+      <a class="tone" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+      <a class="tone" href="mailto:mn649811@dal.ca">CONTACT</a>
+    </nav>
+  </header>
+
+  <nav class="side" aria-label="Projects">
+    <ul>
+      <li><a class="pick tone on" href="air-brakes.html" data-i="1" aria-current="page">AIR BRAKES</a></li>
+      <li><a class="pick tone" href="keychain-camera.html" data-i="2">KEYCHAIN CAMERA</a></li>
+      <li><a class="pick tone" href="arctic-leg.html" data-i="3">ARCTIC LEG</a></li>
+      <li><a class="pick tone" href="fsae-safety-light.html" data-i="4">FSAE SAFETY LIGHT</a></li>
+      <li><a class="pick tone" href="polaris-lifeline.html" data-i="5">POLARIS LIFELINE</a></li>
+      <li><a class="pick tone" href="solar-lamp.html" data-i="6">SOLAR LAMP</a></li>
+    </ul>
+  </nav>
+
+  <section class="stage tz" data-bg="dark" aria-label="Project">
+    <div class="layer on" style="background: #6F9BCF"><video src="images/air-brakes/hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/keychain-camera/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/arctic-leg/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/fsae-safety-light/hero.mp4" muted loop playsinline preload="none" aria-hidden="true" class="mid"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/polaris-lifeline/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #1A1A1C"><video src="images/solar-lamp/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="shade" aria-hidden="true"></div>
+    <a href="#problem" class="cue">SCROLL TO LEARN MORE<svg class="cue-arrow" aria-hidden="true" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M7 1V20"></path><path d="M1.5 14.5L7 20L12.5 14.5"></path></svg></a>
+    <div class="copy">
+      <div class="info on" aria-hidden="false">
+        <h1 class="ttl">Air Brakes</h1>
+        <p class="say"><span>[noun]</span><span>[air-breyks]</span></p>
+        <p class="def">flaps that open into the airflow during flight, slowing a rocket just enough that it peaks at the altitude it was aiming for.</p>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Keychain Camera</p>
+        <p class="say"><span>[noun]</span><span>[kee-cheyn kam-er-uh]</span></p>
+        <p class="def">a camera small enough to clip onto your keys, built to come everywhere with you and be ready the moment something is worth capturing.</p>
+        <a class="open" href="keychain-camera.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Arctic Leg</p>
+        <p class="say"><span>[noun]</span><span>[ahrk-tik leg]</span></p>
+        <p class="def">a robotic leg built to jump, flip and land on snow and ice, trained entirely in simulation.</p>
+        <a class="open" href="arctic-leg.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">FSAE Safety Light</p>
+        <p class="say"><span>[noun]</span><span>[ef-es-ey-ee seyf-tee lahyt]</span></p>
+        <p class="def">the light on a Formula SAE car’s roll hoop that tells everyone nearby, at a glance, whether the high-voltage system is safe or live.</p>
+        <a class="open" href="fsae-safety-light.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Polaris Lifeline</p>
+        <p class="say"><span>[noun]</span><span>[puh-lair-is lahyf-lahyn]</span></p>
+        <p class="def">a map that uses machine learning and satellite data to find river ice near northern towns, so officials can warn people before a flood.</p>
+        <a class="open" href="polaris-lifeline.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Solar Lamp</p>
+        <p class="say"><span>[noun]</span><span>[soh-ler lamp]</span></p>
+        <p class="def">a lamp that soaks up sunlight during the day and gives it back at night, with no cord and no outlet needed.</p>
+        <a class="open" href="solar-lamp.html">OPEN PROJECT →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell">
+<main>
+<section id="problem" class="sx tz" aria-label="Problem" style="--bg: #F6F8FA">
+<h2 class="h">Problem</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">Why does a rocket need brakes?</h3><p class="a">A solid motor can’t be turned down or shut off. Once it burns out, the only control left is drag.</p></div></div>
+<figure class="v pic"><div class="cells two" style="grid-template-columns: repeat(2, minmax(0, 1fr))">
+<div><svg viewBox="0 0 560 430" style="display: block; width: 100%" role="img" aria-label="Side view of the rocket body with the flaps closed, flush with the body">
+<path d="M170,0 V430 M390,0 V430 M130,0 V430 M430,0 V430 M90,0 V430 M470,0 V430 M50,0 V430 M510,0 V430" fill="none" stroke="#101820" stroke-width="1" opacity=".55"></path>
+<path d="M196,0 V430 M364,0 V430" stroke="#101820" stroke-width="4" fill="none"></path>
+<path d="M196,84 H364 M196,340 H364" stroke="#101820" stroke-width="1.5" fill="none"></path>
+<path d="M194,210 h4 v28 h-4 Z M362,210 h4 v28 h-4 Z M238,210 h84 v28 h-84 Z" fill="var(--fl)"></path>
+</svg><p class="m cap">Closed: flush with the body, air slides past</p></div>
+<div><svg viewBox="0 0 560 430" style="display: block; width: 100%" role="img" aria-label="Side view of the rocket body with three flaps slid straight out">
+<path d="M170,0 V96 C170,150 57,170 57,236 C57,300 119,340 130,430 M390,0 V96 C390,150 503,170 503,236 C503,300 441,340 430,430 M130,0 V96 C130,150 46,170 46,236 C46,300 92,340 100,430 M430,0 V96 C430,150 514,170 514,236 C514,300 468,340 460,430 M90,0 V96 C90,150 34,170 34,236 C34,300 65,340 71,430 M470,0 V96 C470,150 526,170 526,236 C526,300 495,340 489,430 M50,0 V96 C50,150 23,170 23,236 C23,300 38,340 41,430 M510,0 V96 C510,150 537,170 537,236 C537,300 522,340 519,430" fill="none" stroke="#101820" stroke-width="1" opacity=".55"></path>
+<path d="M196,0 V430 M364,0 V430" stroke="#101820" stroke-width="4" fill="none"></path>
+<path d="M196,84 H364 M196,340 H364" stroke="#101820" stroke-width="1.5" fill="none"></path>
+<path d="M84,210 h114 v28 h-114 Z M362,210 h114 v28 h-114 Z" fill="var(--fl)"></path>
+<path d="M238,210 H322 L338,226 H222 Z" fill="#8A2A0C"></path>
+<path d="M222,226 h116 v38 h-116 Z" fill="var(--fl)"></path>
+</svg><p class="m cap">Open: three flaps slide straight out and slow it</p></div>
+</div></figure>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What if the drag is wrong?</h3><p class="a">Too little and the rocket goes too high. Too much and it falls short.</p></div></div>
+<div class="v">
+<div class="plot" style="aspect-ratio: 1112 / 470" role="img" aria-label="Illustrative flight paths. Flaps closed: the rocket passes the target height. Flaps open part way: it peaks at the target. Flaps fully open: it falls short.">
+<svg viewBox="0 0 1000 440" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0,97.9 H1000" stroke="#101820" stroke-width="1.5" stroke-dasharray="8 6" fill="none" vector-effect="non-scaling-stroke"></path>
+<path d="M311.1,256.1 L320.0,249.2 L328.9,242.3 L337.8,235.6 L346.7,229.1 L355.6,222.6 L364.4,216.3 L373.3,210.2 L382.2,204.1 L391.1,198.2 L400.0,192.4 L408.9,186.8 L417.8,181.3 L426.7,175.9 L435.6,170.6 L444.4,165.4 L453.3,160.4 L462.2,155.5 L471.1,150.7 L480.0,146.1 L488.9,141.5 L497.8,137.1 L506.7,132.8 L515.6,128.7 L524.4,124.6 L533.3,120.7 L542.2,116.9 L551.1,113.2 L560.0,109.6 L568.9,106.2 L577.8,102.8 L586.7,99.6 L595.6,96.5 L604.4,93.5 L613.3,90.7 L622.2,87.9 L631.1,85.3 L640.0,82.7 L648.9,80.3 L657.8,78.1 L666.7,75.9 L675.6,73.8 L684.4,71.9 L693.3,70.0 L702.2,68.3 L711.1,66.7 L720.0,65.2 L728.9,63.9 L737.8,62.6 L746.7,61.5 L755.6,60.4 L764.4,59.5 L773.3,58.7 L782.2,58.0 L791.1,57.4 L800.0,56.9 L808.9,56.6 L817.8,56.3 L826.7,56.2 L835.6,56.2 L844.4,56.3 L853.3,56.5 L862.2,56.8 L871.1,57.2 L880.0,57.8 L888.9,58.4 L897.8,59.2 L906.7,60.1 L915.6,61.1 L924.4,62.2 L933.3,63.4 L942.2,64.7 L951.1,66.2 L960.0,67.7 L968.9,69.4 L977.8,71.1 L986.7,73.0 L995.6,75.0 L1000.0,76.1" stroke="#101820" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"></path>
+<path d="M0.0,440.0 L8.9,439.8 L17.8,439.2 L26.7,438.4 L35.6,437.1 L44.4,435.6 L53.3,433.7 L62.2,431.4 L71.1,428.8 L80.0,425.9 L88.9,422.7 L97.8,419.1 L106.7,415.2 L115.6,410.9 L124.4,406.3 L133.3,401.4 L142.2,396.1 L151.1,390.5 L160.0,384.5 L168.9,378.2 L177.8,371.6 L186.7,364.6 L195.6,357.3 L204.4,349.6 L213.3,341.7 L222.2,333.3 L231.1,325.0 L240.0,316.8 L248.9,308.7 L257.8,300.8 L266.7,293.0 L275.6,285.3 L284.4,277.8 L293.3,270.5 L302.2,263.2 L311.1,256.1 L311.1,256.1" stroke="#101820" stroke-width="4" fill="none" vector-effect="non-scaling-stroke"></path>
+<path id="flap-path" d="" stroke="var(--fl)" stroke-width="5" fill="none" vector-effect="non-scaling-stroke"></path>
+</svg>
+<span class="dot o" style="left: 31.11%; top: 58.21%"></span>
+<span class="dot" id="flap-peak"></span>
+<span class="l" style="left: 0; top: calc(22.24% - 26px)">Target height</span>
+<span class="l ph2" style="left: 83.56%; top: calc(12.77% - 30px); transform: translateX(-50%)">Without flaps</span>
+<span class="l" style="left: calc(31.11% + 18px); top: calc(58.21% + 4px)">Flaps open</span>
+<span class="l g" style="left: calc(31.11% + 18px); bottom: 8px">Illustrative</span>
+</div>
+<div class="ctl"><label for="flap-range">Open the flaps</label><input id="flap-range" class="sl" type="range" min="0" max="100" step="1" aria-describedby="flap-out"></div>
+<div class="ctl" style="margin-top: 4px"><span></span><p id="flap-out" class="m fl" aria-live="polite"></p></div>
+</div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What do the flaps have to do?</h3></div></div>
+<div class="parts stk" style="margin-top: 32px"><div><p class="m" style="font-weight: 700; padding-bottom: 12px">Functions</p><table class="tb"><tbody><tr><th scope="row">Slow the rocket after burnout</th><td><br></td></tr><tr><th scope="row">Adjust themselves in flight</th><td><br></td></tr><tr><th scope="row">Peak at a chosen height</th><td><br></td></tr></tbody></table></div>
+<div><p class="m" style="font-weight: 700; padding-bottom: 12px">Constraints</p><table class="tb"><tbody><tr><th scope="row">Leave room for the electronics</th><td><br></td></tr><tr><th scope="row">Sit flush with the body when closed</th><td><br></td></tr></tbody></table></div></div>
+</div>
+</section>
+<section class="sx tz" aria-label="Prototyping" style="--bg: #F6F8FA">
+<h2 class="h">Prototyping</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">How far along is it?</h3></div></div>
+<div class="v st" style="margin-top: 32px"><table class="tb"><tbody><tr><th scope="row">Simulate a past flight</th><td class="ok">Done</td></tr><tr><th scope="row">Filter our own altitude data</th><td class="mid">Proven in MATLAB</td></tr><tr><th scope="row">Build the PID control</th><td class="mid">Just started</td></tr><tr><th scope="row">Build the physical brakes</th><td class="no">Not started</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Where did we start?</h3><p class="a">With a flight from a past year. We recreated it in Python using RocketPy, a tool that simulates rocket flights. That gave us a known flight to test against.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div class="ink"><pre class="code">Cesaroni_2437K660_17A = SolidMotor(
+    <i class="ca">thrust_source</i>=<i class="cs">"Cesaroni_2437K660-17A.eng"</i>,
+    <i class="ca">dry_mass</i>=<i class="cn">0.772</i>,
+    <i class="ca">dry_inertia</i>=(<i class="cn">0.021</i>, <i class="cn">0.021</i>, <i class="cn">0.0005</i>),
+    <i class="ca">nozzle_radius</i>=<i class="cn">10.4715</i> / <i class="cn">1000</i>,
+    <i class="ca">grain_number</i>=<i class="cn">6</i>,
+    <i class="ca">grain_density</i>=<i class="cn">1815</i>,
+    <i class="ca">grain_outer_radius</i>=<i class="cn">24</i> / <i class="cn">1000</i>,
+    <i class="ca">grain_initial_inner_radius</i>=<i class="cn">9</i> / <i class="cn">1000</i>,
+    <i class="ca">grain_initial_height</i>=<i class="cn">70</i> / <i class="cn">1000</i>,
+    <i class="ca">grain_separation</i>=<i class="cn">5</i> / <i class="cn">1000</i>,
+    <i class="ca">grains_center_of_mass_position</i>=<i class="cn">0.26</i>,
+    <i class="ca">center_of_dry_mass_position</i>=<i class="cn">0.28</i>,
+    <i class="ca">nozzle_position</i>=<i class="cn">0</i>,
+    <i class="ca">burn_time</i>=<i class="cn">3.7</i>,
+    <i class="ca">throat_radius</i>=<i class="cn">6</i> / <i class="cn">1000</i>,
+    <i class="ca">coordinate_system_orientation</i>=<i class="cs">"nozzle_to_combustion_chamber"</i>
+)</pre></div><div class="ink"><div class="gp" style="margin: 44px 20px 48px 76px" role="img" aria-label="Height over time from the RocketPy simulation. The rocket climbs quickly, slows, and peaks at about 3,300 metres after about 23 seconds."><svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M166.7,0 V1000 M333.3,0 V1000 M500.0,0 V1000 M666.7,0 V1000 M833.3,0 V1000 M0,722.2 H1000 M0,444.4 H1000 M0,166.7 H1000" stroke="#2C3844" stroke-width="1" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path><path d="M0.5,999.7 L12.7,997.6 L24.9,991.9 L37.1,982.5 L49.2,969.4 L61.4,953.0 L73.6,933.5 L85.8,911.2 L97.9,886.4 L110.1,859.2 L122.3,830.5 L134.4,801.3 L146.6,772.2 L158.8,744.1 L171.0,717.1 L183.1,691.3 L195.3,666.4 L207.5,642.5 L219.7,619.6 L231.8,597.4 L244.0,576.2 L256.2,555.7 L268.3,535.8 L280.5,516.7 L292.7,498.2 L304.9,480.3 L317.0,463.1 L329.2,446.5 L341.4,430.3 L353.6,414.7 L365.7,399.5 L377.9,384.9 L390.1,370.7 L402.3,357.0 L414.4,343.7 L426.6,330.8 L438.8,318.4 L450.9,306.3 L463.1,294.7 L475.3,283.3 L487.5,272.5 L499.6,261.8 L511.8,251.8 L524.0,241.8 L536.2,232.3 L548.3,223.2 L560.5,214.3 L572.7,205.7 L584.9,197.5 L597.0,189.7 L609.2,181.9 L621.4,174.5 L633.5,167.5 L645.7,160.8 L657.9,154.2 L670.1,148.1 L682.2,142.1 L694.4,136.4 L706.6,131.1 L718.8,125.9 L730.9,120.9 L743.1,116.4 L755.3,111.9 L767.5,108.0 L779.6,104.1 L791.8,100.5 L804.0,97.1 L816.1,94.1 L828.3,91.1 L840.5,88.5 L852.7,85.9 L864.8,83.9 L877.0,82.1 L889.2,80.3 L901.4,79.1 L913.5,77.8 L925.7,76.9 L937.9,76.1 L950.1,75.5 L962.2,75.4 L974.4,75.1 L986.6,75.4 L998.4,75.8" stroke="#F7DF6E" stroke-width="3" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path></svg><span class="gl" style="right: calc(100% + 10px); top: calc(100.00% - 10px)">0</span><span class="gl" style="right: calc(100% + 10px); top: calc(72.22% - 10px)">1,000</span><span class="gl" style="right: calc(100% + 10px); top: calc(44.44% - 10px)">2,000</span><span class="gl" style="right: calc(100% + 10px); top: calc(16.67% - 10px)">3,000</span><span class="gl" style="left: 0.00%; top: calc(100% + 10px); transform: translateX(-50%)">0</span><span class="gl" style="left: 16.67%; top: calc(100% + 10px); transform: translateX(-50%)">4</span><span class="gl" style="left: 33.33%; top: calc(100% + 10px); transform: translateX(-50%)">8</span><span class="gl" style="left: 50.00%; top: calc(100% + 10px); transform: translateX(-50%)">12</span><span class="gl" style="left: 66.67%; top: calc(100% + 10px); transform: translateX(-50%)">16</span><span class="gl" style="right: 0; top: calc(100% + 10px)">seconds</span><span class="gl" style="left: -58px; top: -34px">metres</span><span class="gl" style="right: 0; top: calc(7.51% + 52px); width: 104px; white-space: normal; text-align: right; color: #F7DF6E; font-weight: 700">Peak: about 3,300 m</span></div></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Why measure our own altitude?</h3><p class="a">In past years we used the Blue Raven, an altimeter you can buy. It did all the filtering for us. This year we want to report our own altitude data.</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">How do we turn noisy readings into one height?</h3><p class="a">With a Kalman filter, which blends two imperfect sensors into one height. To test ours in MATLAB, we took the RocketPy flight and added noise to copy a real barometer and accelerometer. In the stretch below, the filter landed almost exactly on the true path at every update.</p></div></div>
+<div class="v simw pic"><img loading="lazy" decoding="async" width="2220" height="986" class="sim" src="images/air-brakes/simulink.webp" alt="Simulink model. The RocketPy flight feeds a modelled barometer and a modelled accelerometer, each with noise added. Both go into a Kalman filter, and all four heights are compared on one graph."></div>
+<div class="pic"><div class="ink" style="height: auto; min-height: 0"><div class="gp four" role="img" aria-label="A zoomed-in stretch of the flight. The accelerometer line sits well above the true path, the barometer jumps around it, and the Kalman filter steps back onto it at every update."><svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M10.4,0 V1000 M124.7,0 V1000 M239.1,0 V1000 M353.4,0 V1000 M467.8,0 V1000 M581.6,0 V1000 M695.9,0 V1000 M809.8,0 V1000 M924.1,0 V1000 M0,76.6 H1000 M0,181.4 H1000 M0,286.2 H1000 M0,391.8 H1000 M0,497.4 H1000 M0,602.2 H1000 M0,707.1 H1000 M0,811.9 H1000 M0,917.5 H1000" stroke="#2C3844" stroke-width="1" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path><path d="M0.0,719.0 L34.5,683.5 L69.0,648.0 L103.4,612.5 L137.9,577.1 L172.4,541.7 L206.9,506.3 L241.4,470.9 L275.9,435.6 L310.3,400.2 L344.8,364.9 L379.3,329.7 L413.8,294.4 L448.3,259.2 L482.8,224.0 L517.2,188.8 L551.7,153.7 L586.2,118.6 L620.7,83.5 L655.2,48.4 L689.7,13.3 L724.1,-21.7 L758.6,-56.7 L793.1,-91.6 L827.6,-126.6 L862.1,-161.5 L896.6,-196.4 L931.0,-231.3 L965.5,-266.1 L1000.0,-301.0" stroke="#7ED957" stroke-width="3" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path><path d="M24.9,1000.0 L67.6,943.7 L124.7,900.9 L181.9,843.9 L239.1,779.0 L296.3,730.3 L353.4,654.1 L410.6,619.1 L467.8,547.8 L524.9,491.8 L581.6,428.3 L638.8,372.1 L695.9,316.0 L753.1,269.0 L809.8,186.6 L866.9,142.9 L924.1,82.5 L981.3,17.1 L1000.0,5.2" stroke="#6AA9F4" stroke-width="3" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path><path d="M0.0,1019.5 L34.5,984.4 L69.0,949.3 L103.4,914.3 L137.9,879.3 L172.4,844.3 L206.9,809.4 L241.4,774.5 L275.9,739.6 L310.3,704.7 L344.8,669.8 L379.3,635.0 L413.8,600.2 L448.3,565.4 L482.8,530.6 L517.2,495.9 L551.7,461.2 L586.2,426.5 L620.7,391.9 L655.2,357.2 L689.7,322.6 L724.1,288.0 L758.6,253.4 L793.1,218.9 L827.6,184.4 L862.1,149.9 L896.6,115.4 L931.0,81.0 L965.5,46.5 L1000.0,12.1" stroke="#F7DF6E" stroke-width="3" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path><path d="M67.6,1000.0 L67.6,951.7 L124.7,951.7 L124.7,893.7 L181.9,893.7 L181.9,836.4 L239.1,836.4 L239.1,778.4 L296.3,778.4 L296.3,721.2 L353.4,721.2 L353.4,663.2 L410.6,663.2 L410.6,605.9 L467.8,605.9 L467.8,547.6 L524.9,547.6 L524.9,490.0 L581.6,490.0 L581.6,432.7 L638.8,432.7 L638.8,374.7 L695.9,374.7 L695.9,317.5 L753.1,317.5 L753.1,261.0 L809.8,261.0 L809.8,203.0 L866.9,203.0 L866.9,145.7 L924.1,145.7 L924.1,88.5 L981.3,88.5 L981.3,31.2 L1000.0,31.2" stroke="#FF8A3D" stroke-width="3" fill="none" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path></svg><span class="gl zt" style="left: 20px; top: 20px">Height over time, zoomed in</span></div><div class="key"><div><p style="color: #F7DF6E"><b>True flight path</b></p><p>The height from RocketPy</p></div><div><p style="color: #7ED957"><b>Accelerometer</b></p><p>Drifts further off over time</p></div><div><p style="color: #6AA9F4"><b>Barometer</b></p><p>Noisy, jumps above and below</p></div><div><p style="color: #FF8A3D"><b>Kalman filter</b></p><p>Back on the true path at every update</p></div></div></div></div>
+</div>
+</section>
+<section class="sx tz sky" aria-label="Next steps" style="--bg: #A9C7E6">
+<h2 class="h">Next steps</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">How will the flaps know how far to open?</h3><p class="a">A PID controller will compare the rocket’s predicted peak with the target and adjust the flaps, over and over. We’re starting to build it now, and the filtered flight gives us something to check it against.</p></div></div>
+<div class="v plot" style="aspect-ratio: 1112 / 520; margin-top: 76px" role="img" aria-label="Illustrative diagram. The rocket measures height and speed, predicts its peak, adjusts the flaps and repeats. Each predicted peak lands closer to the target height."><svg viewBox="0 0 1000 440" preserveAspectRatio="none" aria-hidden="true"><path d="M0,69.2 H1000" stroke="#101820" stroke-width="1.5" stroke-dasharray="8 6" fill="none" vector-effect="non-scaling-stroke"></path><path d="M159.4,289.1 L171.0,279.8 L182.6,270.8 L194.2,261.9 L205.8,253.1 L217.4,244.6 L229.0,236.2 L240.6,228.0 L252.2,220.0 L263.8,212.1 L275.4,204.4 L287.0,196.9 L298.6,189.6 L310.1,182.4 L321.7,175.4 L333.3,168.5 L344.9,161.8 L356.5,155.3 L368.1,148.9 L379.7,142.8 L391.3,136.7 L402.9,130.9 L414.5,125.2 L426.1,119.6 L437.7,114.2 L449.3,109.0 L460.9,103.9 L472.5,99.0 L484.1,94.3 L495.7,89.7 L507.2,85.2 L518.8,81.0 L530.4,76.8 L542.0,72.9 L553.6,69.1 L565.2,65.4 L576.8,61.9 L588.4,58.5 L600.0,55.4 L611.6,52.3 L623.2,49.4 L634.8,46.7 L646.4,44.1 L658.0,41.7 L669.6,39.4 L681.2,37.2 L692.8,35.3 L704.3,33.4 L715.9,31.8 L727.5,30.2 L739.1,28.9 L750.7,27.6 L762.3,26.6 L773.9,25.6 L785.5,24.8 L797.1,24.2 L808.7,23.7 L820.3,23.4 L831.9,23.2 L843.5,23.2 L846.4,23.2" stroke="#101820" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"></path><path d="M289.9,196.5 L301.4,189.5 L313.0,182.6 L324.6,175.9 L336.2,169.3 L347.8,163.0 L359.4,156.8 L371.0,150.8 L382.6,145.0 L394.2,139.3 L405.8,133.9 L417.4,128.5 L429.0,123.4 L440.6,118.4 L452.2,113.6 L463.8,109.0 L475.4,104.5 L487.0,100.1 L498.6,96.0 L510.1,92.0 L521.7,88.1 L533.3,84.4 L544.9,80.9 L556.5,77.6 L568.1,74.3 L579.7,71.3 L591.3,68.4 L602.9,65.7 L614.5,63.1 L626.1,60.6 L637.7,58.3 L649.3,56.2 L660.9,54.2 L672.5,52.4 L684.1,50.8 L695.7,49.2 L707.2,47.9 L718.8,46.6 L730.4,45.6 L742.0,44.7 L753.6,43.9 L765.2,43.3 L776.8,42.8 L788.4,42.5 L800.0,42.3 L811.6,42.3 L811.6,42.3" stroke="#101820" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"></path><path d="M420.3,129.9 L431.9,125.2 L443.5,120.7 L455.1,116.3 L466.7,112.2 L478.3,108.2 L489.9,104.4 L501.4,100.8 L513.0,97.3 L524.6,94.1 L536.2,91.0 L547.8,88.0 L559.4,85.2 L571.0,82.6 L582.6,80.1 L594.2,77.8 L605.8,75.7 L617.4,73.7 L629.0,71.9 L640.6,70.2 L652.2,68.7 L663.8,67.3 L675.4,66.1 L687.0,65.0 L698.6,64.1 L710.1,63.4 L721.7,62.7 L733.3,62.3 L744.9,62.0 L756.5,61.8 L768.1,61.8 L768.1,61.8" stroke="#101820" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"></path><path d="M0.0,431.0 L11.6,421.1 L23.2,410.9 L34.8,400.1 L46.4,389.0 L58.0,377.9 L69.6,367.1 L81.2,356.4 L92.8,345.9 L104.3,335.6 L115.9,325.4 L127.5,315.5 L139.1,305.7 L150.7,296.2 L159.4,289.1" stroke="#101820" stroke-width="4" fill="none" vector-effect="non-scaling-stroke"></path><path d="M159.4,289.1 L171.0,279.9 L182.6,270.8 L194.2,262.0 L205.8,253.4 L217.4,244.9 L229.0,236.7 L240.6,228.6 L252.2,220.8 L263.8,213.1 L275.4,205.6 L287.0,198.3 L298.6,191.2 L310.1,184.4 L321.7,177.7 L333.3,171.3 L344.9,165.1 L356.5,159.1 L368.1,153.4 L379.7,147.8 L391.3,142.4 L402.9,137.3 L414.5,132.3 L426.1,127.5 L437.7,122.9 L449.3,118.6 L460.9,114.5 L472.5,110.5 L484.1,106.8 L495.7,103.3 L507.2,100.0 L518.8,96.9 L530.4,93.9 L542.0,91.2 L553.6,88.6 L565.2,86.2 L576.8,83.9 L588.4,81.8 L600.0,79.9 L611.6,78.2 L623.2,76.6 L634.8,75.2 L646.4,73.9 L658.0,72.8 L669.6,71.8 L681.2,71.0 L692.8,70.3 L704.3,69.8 L715.9,69.4 L727.5,69.2 L739.1,69.2 L742.0,69.2" stroke="var(--fl)" stroke-width="5" fill="none" vector-effect="non-scaling-stroke"></path></svg><span class="dot o" style="left: 15.94%; top: 65.70%"></span><span class="dot o" style="left: 28.99%; top: 44.66%"></span><span class="dot o" style="left: 42.03%; top: 29.51%"></span><span class="l stp" style="left: calc(15.94% + 20px); top: calc(65.70% + 8px)"><b>1</b><span>Measure height and speed</span></span><span class="l stp ph2" style="left: 84.35%; top: calc(5.28% - 56px); transform: translateX(-50%)"><b>2</b><span>Predict the peak</span></span><span class="l stp ph3 fl" style="left: calc(28.99% + 20px); top: calc(44.66% + 8px)"><b>3</b><span>Adjust the flaps, repeat</span></span><span class="dot" style="left: 73.91%; top: 15.72%"></span><span class="l" style="left: 0; top: calc(15.72% - 26px)">Target height</span></div>
+
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What will it be made of?</h3></div></div>
+<figure class="v exw" style="border-top: 1px solid #101820; border-bottom: 1px solid #101820; padding: 52px 0"><img loading="lazy" decoding="async" width="2672" height="428" class="ex" src="images/air-brakes/rocket-exploded.webp" alt="The rocket pulled apart in a line: motor, fins, body tube, air brakes with three flaps slid out, electronics bay, upper tube and nose cone"></figure>
+
+<div class="parts"><div><p class="m" style="font-weight: 700; padding-bottom: 12px">Mechanical</p><table class="tb"><tbody><tr><th scope="row">Flaps</th><td>Three, sliding straight out. Machined aluminum. We haven’t settled on the size yet</td></tr><tr><th scope="row">Drive</th><td>Moves the flaps in and out. We haven’t picked the motor yet</td></tr></tbody></table></div>
+<div><p class="m" style="font-weight: 700; padding-bottom: 12px">Electrical</p><table class="tb"><tbody><tr><th scope="row">Barometer</th><td>Senses height from air pressure</td></tr><tr><th scope="row">Accelerometer</th><td>Senses changes in speed</td></tr><tr><th scope="row">Flight computer</th><td>Runs the filter and the PID control. It’s our main STM board, which runs everything on the rocket</td></tr></tbody></table></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What now?</h3><p class="a">Finish the PID control and test it against our simulated flight. Once that works, we start building the physical brakes.</p></div></div>
+</div>
+</section>
+</main>
+  </div>
+
+</div>
+
+<!-- The home page, so scrolling past the end of the project carries on into it. -->
+<section class="home" aria-label="Home">
+    <header class="top top--home">
+      <nav class="nav" aria-label="Main">
+        <a class="tk" href="index.html" aria-current="page">HOME</a>
+        <a class="tk" href="air-brakes.html">PROJECTS</a>
+        <a class="tk" href="about.html">ABOUT</a>
+      </nav>
+      <nav class="nav nav--right" aria-label="Contact">
+        <a class="tk" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="tk" href="mailto:mn649811@dal.ca">CONTACT</a>
+      </nav>
+    </header>
+
+    <div class="work">
+      <div class="strip">
+
+        <a class="card" href="air-brakes.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Air Brakes</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MATLAB</li>
+                <li class="tag tag--sw">Python</li>
+                <li class="tag tag--sw">Kalman Filters</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #8FB4DD">
+            <video src="images/air-brakes.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="keychain-camera.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Keychain Camera</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Embedded Systems</li>
+                <li class="tag tag--me">Product Design</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #E8D9A0">
+            <video src="images/keychain-camera.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="arctic-leg.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Arctic Leg</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MuJoCo</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #7D9BD6">
+            <video src="images/arctic-leg.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="fsae-safety-light.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">FSAE Safety Light</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Altium Designer</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #6E6F73">
+            <video src="images/fsae-safety-light.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="polaris-lifeline.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Polaris Lifeline</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">Machine Learning</li>
+                <li class="tag tag--sw">QGIS</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #2B3A6B">
+            <video src="images/polaris-lifeline.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="solar-lamp.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Solar Lamp</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Circuits</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo card__photo--studio">
+            <img class="card__product" src="images/solar-lamp.webp" alt="" loading="lazy">
+          </div>
+        </a>
+
+      </div>
+    </div>
+</section>
+
+</body>
+</html>

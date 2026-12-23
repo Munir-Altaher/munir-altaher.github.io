@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solar Lamp — Munir Al Taher</title>
+  <meta name="description" content="A lamp that soaks up sunlight during the day and gives it back at night, with no cord and no outlet needed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="project.css">
+  <script>
+    // Scale the page to the screen before anything is drawn (1440px wide = 100%).
+    document.documentElement.style.setProperty('--z', innerWidth >= 900 ? Math.max(0.62, Math.min(2.6, innerWidth / 1440)) : 1);
+  </script>
+  <script src="script.js" defer></script>
+  <script src="project.js" defer></script>
+</head>
+<body>
+<div class="page" data-project="6">
+
+  <header class="top">
+    <nav class="nav" aria-label="Main">
+      <a class="tone" href="index.html">HOME</a>
+      <a class="tone" href="air-brakes.html" aria-current="true">PROJECTS</a>
+      <a class="tone" href="about.html">ABOUT</a>
+    </nav>
+    <nav class="nav nav--right" aria-label="Contact">
+      <a class="tone" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+      <a class="tone" href="mailto:mn649811@dal.ca">CONTACT</a>
+    </nav>
+  </header>
+
+  <nav class="side" aria-label="Projects">
+    <ul>
+      <li><a class="pick tone" href="air-brakes.html" data-i="1">AIR BRAKES</a></li>
+      <li><a class="pick tone" href="keychain-camera.html" data-i="2">KEYCHAIN CAMERA</a></li>
+      <li><a class="pick tone" href="arctic-leg.html" data-i="3">ARCTIC LEG</a></li>
+      <li><a class="pick tone" href="fsae-safety-light.html" data-i="4">FSAE SAFETY LIGHT</a></li>
+      <li><a class="pick tone" href="polaris-lifeline.html" data-i="5">POLARIS LIFELINE</a></li>
+      <li><a class="pick tone on" href="solar-lamp.html" data-i="6" aria-current="page">SOLAR LAMP</a></li>
+    </ul>
+  </nav>
+
+  <section class="stage tz" data-bg="dark" aria-label="Project">
+    <div class="layer" style="background: #6F9BCF"><video src="images/air-brakes/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/keychain-camera/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/arctic-leg/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/fsae-safety-light/hero.mp4" muted loop playsinline preload="none" aria-hidden="true" class="mid"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/polaris-lifeline/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer on" style="background: #1A1A1C"><video src="images/solar-lamp/hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+    <div class="shade" aria-hidden="true"></div>
+    <a href="#problem" class="cue">SCROLL TO LEARN MORE<svg class="cue-arrow" aria-hidden="true" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M7 1V20"></path><path d="M1.5 14.5L7 20L12.5 14.5"></path></svg></a>
+    <div class="copy">
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Air Brakes</p>
+        <p class="say"><span>[noun]</span><span>[air-breyks]</span></p>
+        <p class="def">flaps that open into the airflow during flight, slowing a rocket just enough that it peaks at the altitude it was aiming for.</p>
+        <a class="open" href="air-brakes.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Keychain Camera</p>
+        <p class="say"><span>[noun]</span><span>[kee-cheyn kam-er-uh]</span></p>
+        <p class="def">a camera small enough to clip onto your keys, built to come everywhere with you and be ready the moment something is worth capturing.</p>
+        <a class="open" href="keychain-camera.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Arctic Leg</p>
+        <p class="say"><span>[noun]</span><span>[ahrk-tik leg]</span></p>
+        <p class="def">a robotic leg built to jump, flip and land on snow and ice, trained entirely in simulation.</p>
+        <a class="open" href="arctic-leg.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">FSAE Safety Light</p>
+        <p class="say"><span>[noun]</span><span>[ef-es-ey-ee seyf-tee lahyt]</span></p>
+        <p class="def">the light on a Formula SAE car’s roll hoop that tells everyone nearby, at a glance, whether the high-voltage system is safe or live.</p>
+        <a class="open" href="fsae-safety-light.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Polaris Lifeline</p>
+        <p class="say"><span>[noun]</span><span>[puh-lair-is lahyf-lahyn]</span></p>
+        <p class="def">a map that uses machine learning and satellite data to find river ice near northern towns, so officials can warn people before a flood.</p>
+        <a class="open" href="polaris-lifeline.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info on" aria-hidden="false">
+        <h1 class="ttl">Solar Lamp</h1>
+        <p class="say"><span>[noun]</span><span>[soh-ler lamp]</span></p>
+        <p class="def">a lamp that soaks up sunlight during the day and gives it back at night, with no cord and no outlet needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell">
+<main>
+<section id="problem" class="sx tz" aria-label="Problem" style="--bg: #F6F8FA">
+<h2 class="h">Problem</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">Who is it for?</h3><p class="a">The people of Pallccapampa, a village more than 4,000 metres up in the mountains of Peru. Their homes aren’t wired for electricity, and the sun sets around 6:30 every evening, all year.</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What do they use for light now?</h3><p class="a">Three things, and each one has a problem.</p></div></div>
+<div class="v" style="margin-top: 32px"><table class="tb"><tbody><tr><th scope="row">Kerosene lamps</th><td>Harmful gas builds up inside the house</td></tr><tr><th scope="row">Candles</th><td>They burn out quickly, so they get expensive</td></tr><tr><th scope="row">Disposable batteries</th><td>They run out and become waste</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What did it have to do?</h3></div></div>
+<div class="parts" style="margin-top: 32px"><div><p class="m" style="font-weight: 700; padding-bottom: 12px">Functions</p><table class="tb"><tbody><tr><th scope="row">Give at least 300 lumens of light</th></tr><tr><th scope="row">Keep working after sunset</th></tr><tr><th scope="row">Be easy to carry</th></tr><tr><th scope="row">Be easy to fix with local tools</th></tr></tbody></table></div>
+<div><p class="m" style="font-weight: 700; padding-bottom: 12px">Constraints</p><table class="tb"><tbody><tr><th scope="row">No fumes and no flame</th></tr><tr><th scope="row">Cost $40 or less</th></tr><tr><th scope="row">No throwaway batteries</th></tr><tr><th scope="row">Fit in a one or two room home</th></tr></tbody></table></div></div>
+</div>
+</section>
+<section class="sx tz" aria-label="Prototyping" style="--bg: #F6F8FA">
+<h2 class="h">Prototyping</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">What ideas did we have?</h3><p class="a">Three. We scored each one on how well it uses energy, how tough it is, how little waste it makes, and how easy it is to adjust and store. The lantern won.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(3, minmax(0, 1fr))"><div><img loading="lazy" decoding="async" width="1000" height="900" src="images/solar-lamp/sketch-1.webp" alt="Pencil sketch of a box light with two metal prongs on top"><p class="m cap">Prong box, charged at a shared solar station: 80%</p></div><div><img loading="lazy" decoding="async" width="1000" height="900" src="images/solar-lamp/sketch-2.webp" alt="Pencil sketch of a wind turbine on a charging station, next to a box light"><p class="m cap">Wind station, with lights that charge from it: 63%</p></div><div><img loading="lazy" decoding="async" width="1000" height="900" src="images/solar-lamp/sketch-3.webp" alt="Pencil sketch of a lantern with a solar panel on top and a clear box below"><p class="m cap">Solar lantern, charges itself: 87.75%</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Why is it made of wood?</h3><p class="a">We wanted to 3D print the whole thing, but it would have taken about 32 hours and we were only allowed 3. So I drew engineering blueprints with every measurement on them, and gave them to my teammates to build the body out of wood instead.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img loading="lazy" decoding="async" width="1800" height="1137" src="images/solar-lamp/blueprint-tray.webp" alt="Engineering blueprint of the tray that holds the solar panels, with measurements in millimetres" style="display: block; width: 100%; aspect-ratio: 1.58; object-fit: contain"><p class="m cap">My blueprint for the tray that holds the solar panels</p></div><div><img loading="lazy" decoding="async" width="1800" height="1121" src="images/solar-lamp/blueprint-box.webp" alt="Engineering blueprint of the box that holds the electronics, with measurements in millimetres" style="display: block; width: 100%; aspect-ratio: 1.58; object-fit: contain"><p class="m cap">My blueprint for the box that holds the electronics</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What went wrong with the power?</h3><p class="a">The solar circuit didn’t work reliably when we tested it. We were running out of time, so we added batteries as a second way to power the lights.</p></div></div>
+<div class="v st" style="margin-top: 32px"><table class="tb"><tbody><tr><th scope="row">Solar panels only</th><td class="no">Unreliable</td></tr><tr><th scope="row">3 volt batteries</th><td class="mid">Too weak for the lights</td></tr><tr><th scope="row">4.5 volt batteries</th><td class="ok">Works</td></tr></tbody></table></div>
+</div>
+</section>
+<section class="sx tz blush" aria-label="Final design" style="--bg: #F2D3D7">
+<h2 class="h">Final design</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">How does it fit together?</h3><p class="a">In layers, held together with screws. If one part breaks, you can take it off and fix it without touching the rest.</p></div></div>
+<div class="v duo pic"><div class="xp"><img loading="lazy" decoding="async" width="940" height="2442" src="images/solar-lamp/exploded.webp" alt="The lamp pulled apart into seven parts, stacked above each other"><b class="nb" style="left: 98%; top: 11.0%">1</b><b class="nb" style="left: 91.9%; top: 20.8%">2</b><b class="nb" style="left: 98%; top: 29.9%">3</b><b class="nb" style="left: 85%; top: 44.5%">4</b><b class="nb" style="left: 98%; top: 56.9%">5</b><b class="nb" style="left: 84.7%; top: 67.7%">6</b><b class="nb" style="left: 98%; top: 84.4%">7</b></div><table class="tb"><tbody><tr><th scope="row"><b class="nb">1</b>Clear cover</th><td>Keeps rain and dust off the panels</td></tr><tr><th scope="row"><b class="nb">2</b>Solar panels</th><td>Four of them, facing the sun</td></tr><tr><th scope="row"><b class="nb">3</b>Panel tray</th><td>Wood, with slots for the wires</td></tr><tr><th scope="row"><b class="nb">4</b>Electronics</th><td>Wiring board, capacitors and the backup batteries</td></tr><tr><th scope="row"><b class="nb">5</b>Main box</th><td>Wood, with the switch on one side and white mounts for a carrying handle</td></tr><tr><th scope="row"><b class="nb">6</b>LED strips</th><td>Seven of them, shining down</td></tr><tr><th scope="row"><b class="nb">7</b>Light box</th><td>Clear acrylic, spreads the light out</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">How does sunlight become lamp light?</h3><p class="a">The solar panels charge a set of capacitors during the day. At night you flip a switch, and the capacitors power the LEDs. On cloudy days, a second switch runs the lamp from the batteries.</p></div></div>
+<div class="v pic"><div class="xp sm"><img loading="lazy" decoding="async" width="2200" height="1120" src="images/solar-lamp/circuit.webp" alt="Circuit diagram. Four solar panels feed three capacitors through a diode. A switch connects the capacitors to five rows of lights. A second switch connects a battery to the same lights"><b class="nb" style="left: 16%; top: 22%">1</b><b class="nb" style="left: 35.6%; top: 80.5%">2</b><b class="nb" style="left: 50.5%; top: 22%">3</b><b class="nb" style="left: 79%; top: 13.6%">4</b><b class="nb" style="left: 91%; top: 20.5%">5</b><b class="nb" style="left: 88%; top: 93%">6</b></div></div>
+<div class="v" style="margin-top: 36px"><table class="tb"><tbody><tr><th scope="row"><b class="nb">1</b>Solar panels</th><td>Turn sunlight into electricity</td></tr><tr><th scope="row"><b class="nb">2</b>Diode</th><td>Stops the charge from flowing backwards</td></tr><tr><th scope="row"><b class="nb">3</b>Capacitors</th><td>Store the charge</td></tr><tr><th scope="row"><b class="nb">4</b>Switch</th><td>Turns the light on and off</td></tr><tr><th scope="row"><b class="nb">5</b>LEDs</th><td>Light up</td></tr><tr><th scope="row"><b class="nb">6</b>Batteries</th><td>Backup for cloudy days</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Does it work?</h3><p class="a">The light does. It’s almost three times brighter than it needed to be. The solar charging still needs work, so for now it’s most reliable on batteries.</p></div></div>
+<div class="v pic"><img data-dark loading="lazy" decoding="async" width="2200" height="1733" src="images/solar-lamp/lit.jpg" alt="The lamp lit up in a dark workshop"><p class="m cap" style="padding-bottom: 16px">Testing how bright it is in the dark</p></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img loading="lazy" decoding="async" width="1200" height="1200" src="images/solar-lamp/on-bench.jpg" alt="The finished lamp on a workbench, switched on" style="display: block; width: 100%; aspect-ratio: 1; object-fit: cover"><p class="m cap">The finished lamp</p></div><div><img loading="lazy" decoding="async" width="1200" height="1539" src="images/solar-lamp/on-scale.jpg" alt="The half-assembled lamp, wires out, on a lab scale that reads 1018.2 grams" style="display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 60%"><p class="m cap">On the scale: 1,018.2 grams</p></div></div>
+<div class="v st" style="margin-top: 36px"><table class="tb"><tbody><tr><th scope="row">Bright enough</th><td class="ok">860 lumens</td></tr><tr><th scope="row">Lasts the evening</th><td class="ok">About 6.5 hours, calculated</td></tr><tr><th scope="row">Easy to carry</th><td class="ok">About 1 kilogram</td></tr><tr><th scope="row">Charges from the sun</th><td class="mid">Not reliable yet</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What now?</h3><p class="a">Make the solar charging work every time. Swap the capacitors and throwaway batteries for one rechargeable battery, so it lasts longer and makes less waste. Then 3D print the body, so it’s easier to make more of them.</p></div></div>
+</div>
+</section>
+</main>
+  </div>
+
+</div>
+
+<!-- The home page, so scrolling past the end of the project carries on into it. -->
+<section class="home" aria-label="Home">
+    <header class="top top--home">
+      <nav class="nav" aria-label="Main">
+        <a class="tk" href="index.html" aria-current="page">HOME</a>
+        <a class="tk" href="air-brakes.html">PROJECTS</a>
+        <a class="tk" href="about.html">ABOUT</a>
+      </nav>
+      <nav class="nav nav--right" aria-label="Contact">
+        <a class="tk" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="tk" href="mailto:mn649811@dal.ca">CONTACT</a>
+      </nav>
+    </header>
+
+    <div class="work">
+      <div class="strip">
+
+        <a class="card" href="air-brakes.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Air Brakes</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MATLAB</li>
+                <li class="tag tag--sw">Python</li>
+                <li class="tag tag--sw">Kalman Filters</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #8FB4DD">
+            <video src="images/air-brakes.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="keychain-camera.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Keychain Camera</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Embedded Systems</li>
+                <li class="tag tag--me">Product Design</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #E8D9A0">
+            <video src="images/keychain-camera.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="arctic-leg.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Arctic Leg</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MuJoCo</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #7D9BD6">
+            <video src="images/arctic-leg.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="fsae-safety-light.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">FSAE Safety Light</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Altium Designer</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #6E6F73">
+            <video src="images/fsae-safety-light.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="polaris-lifeline.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Polaris Lifeline</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">Machine Learning</li>
+                <li class="tag tag--sw">QGIS</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #2B3A6B">
+            <video src="images/polaris-lifeline.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="solar-lamp.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Solar Lamp</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Circuits</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo card__photo--studio">
+            <img class="card__product" src="images/solar-lamp.webp" alt="" loading="lazy">
+          </div>
+        </a>
+
+      </div>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polaris Lifeline — Munir Al Taher</title>
+  <meta name="description" content="A map that uses machine learning and satellite data to find river ice near northern towns, so officials can warn people before a flood.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="project.css">
+  <script>
+    // Scale the page to the screen before anything is drawn (1440px wide = 100%).
+    document.documentElement.style.setProperty('--z', innerWidth >= 900 ? Math.max(0.62, Math.min(2.6, innerWidth / 1440)) : 1);
+  </script>
+  <script src="script.js" defer></script>
+  <script src="project.js" defer></script>
+</head>
+<body>
+<div class="page" data-project="5">
+
+  <header class="top">
+    <nav class="nav" aria-label="Main">
+      <a class="tone" href="index.html">HOME</a>
+      <a class="tone" href="air-brakes.html" aria-current="true">PROJECTS</a>
+      <a class="tone" href="about.html">ABOUT</a>
+    </nav>
+    <nav class="nav nav--right" aria-label="Contact">
+      <a class="tone" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+      <a class="tone" href="mailto:mn649811@dal.ca">CONTACT</a>
+    </nav>
+  </header>
+
+  <nav class="side" aria-label="Projects">
+    <ul>
+      <li><a class="pick tone" href="air-brakes.html" data-i="1">AIR BRAKES</a></li>
+      <li><a class="pick tone" href="keychain-camera.html" data-i="2">KEYCHAIN CAMERA</a></li>
+      <li><a class="pick tone" href="arctic-leg.html" data-i="3">ARCTIC LEG</a></li>
+      <li><a class="pick tone" href="fsae-safety-light.html" data-i="4">FSAE SAFETY LIGHT</a></li>
+      <li><a class="pick tone on" href="polaris-lifeline.html" data-i="5" aria-current="page">POLARIS LIFELINE</a></li>
+      <li><a class="pick tone" href="solar-lamp.html" data-i="6">SOLAR LAMP</a></li>
+    </ul>
+  </nav>
+
+  <section class="stage tz" data-bg="dark" aria-label="Project">
+    <div class="layer" style="background: #6F9BCF"><video src="images/air-brakes/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/keychain-camera/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/arctic-leg/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #0B0C10"><video src="images/fsae-safety-light/hero.mp4" muted loop playsinline preload="none" aria-hidden="true" class="mid"></video></div>
+    <div class="layer on" style="background: #0B0C10"><video src="images/polaris-lifeline/hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+    <div class="layer" style="background: #1A1A1C"><video src="images/solar-lamp/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+    <div class="shade" aria-hidden="true"></div>
+    <a href="#problem" class="cue">SCROLL TO LEARN MORE<svg class="cue-arrow" aria-hidden="true" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M7 1V20"></path><path d="M1.5 14.5L7 20L12.5 14.5"></path></svg></a>
+    <div class="copy">
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Air Brakes</p>
+        <p class="say"><span>[noun]</span><span>[air-breyks]</span></p>
+        <p class="def">flaps that open into the airflow during flight, slowing a rocket just enough that it peaks at the altitude it was aiming for.</p>
+        <a class="open" href="air-brakes.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Keychain Camera</p>
+        <p class="say"><span>[noun]</span><span>[kee-cheyn kam-er-uh]</span></p>
+        <p class="def">a camera small enough to clip onto your keys, built to come everywhere with you and be ready the moment something is worth capturing.</p>
+        <a class="open" href="keychain-camera.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Arctic Leg</p>
+        <p class="say"><span>[noun]</span><span>[ahrk-tik leg]</span></p>
+        <p class="def">a robotic leg built to jump, flip and land on snow and ice, trained entirely in simulation.</p>
+        <a class="open" href="arctic-leg.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">FSAE Safety Light</p>
+        <p class="say"><span>[noun]</span><span>[ef-es-ey-ee seyf-tee lahyt]</span></p>
+        <p class="def">the light on a Formula SAE car’s roll hoop that tells everyone nearby, at a glance, whether the high-voltage system is safe or live.</p>
+        <a class="open" href="fsae-safety-light.html">OPEN PROJECT →</a>
+      </div>
+      <div class="info on" aria-hidden="false">
+        <h1 class="ttl">Polaris Lifeline</h1>
+        <p class="say"><span>[noun]</span><span>[puh-lair-is lahyf-lahyn]</span></p>
+        <p class="def">a map that uses machine learning and satellite data to find river ice near northern towns, so officials can warn people before a flood.</p>
+      </div>
+      <div class="info" aria-hidden="true">
+        <p class="ttl">Solar Lamp</p>
+        <p class="say"><span>[noun]</span><span>[soh-ler lamp]</span></p>
+        <p class="def">a lamp that soaks up sunlight during the day and gives it back at night, with no cord and no outlet needed.</p>
+        <a class="open" href="solar-lamp.html">OPEN PROJECT →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell">
+<main>
+<section id="problem" class="sx tz" aria-label="Problem" style="--bg: #F6F8FA">
+<h2 class="h">Problem</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">Why does ice flood a town?</h3><p class="a">In spring, the river ice breaks up and starts to move. If it jams against ice that’s still solid, it works like a dam, and the water behind it rises fast.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: minmax(0, 1fr)"><div><img loading="lazy" decoding="async" width="2200" height="846" src="images/polaris-lifeline/ice-jam-1.webp" alt="Drawing of Hay River cut open along the river. Loose ice drifts down the river toward the lake, which is still covered by a thick sheet of ice. The town and forest behind are dry"><p class="m cap">The river ice breaks up and drifts toward the lake, which is still frozen</p></div></div>
+<div class="v more cells pic" style="grid-template-columns: minmax(0, 1fr)"><div><img loading="lazy" decoding="async" width="2200" height="846" src="images/polaris-lifeline/ice-jam-2.webp" alt="The same view. The ice has piled up where the river meets the lake, the water behind it has risen, and most of the houses are standing in water"><p class="m cap">It jams at the river mouth, and the water backs up into town. The dashed line is where the river was before</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Who is it for?</h3><p class="a">Isolated towns in northern Canada. We used Hay River, in the Northwest Territories, as our example. In May 2022, an ice jam flooded it and everyone there was told to leave.</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What would a warning change?</h3><p class="a">If officials can see the ice building up, they can tell people to leave sooner and get supplies ready before the water arrives.</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What did it have to do?</h3></div></div>
+<div class="parts" style="margin-top: 32px"><div><p class="m" style="font-weight: 700; padding-bottom: 12px">Functions</p><table class="tb"><tbody><tr><th scope="row">Spot an ice jam from space</th></tr><tr><th scope="row">Warn days ahead, not hours</th></tr><tr><th scope="row">Show where in town is at risk</th></tr></tbody></table></div>
+<div><p class="m" style="font-weight: 700; padding-bottom: 12px">Constraints</p><table class="tb"><tbody><tr><th scope="row">Use Canadian satellite images</th></tr><tr><th scope="row">Very few past floods to learn from</th></tr><tr><th scope="row">Finished within a hackathon</th></tr></tbody></table></div></div>
+</div>
+</section>
+<section class="sx tz" aria-label="Prototyping" style="--bg: #F6F8FA">
+<h2 class="h">Prototyping</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">Where do the images come from?</h3><p class="a">Three Canadian radar satellites, called the RADARSAT Constellation Mission. Radar can see through cloud and in the dark. I downloaded the images from EODMS, the government’s satellite image website.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img data-dark loading="lazy" decoding="async" width="1200" height="900" src="images/polaris-lifeline/satellite.jpg" alt="Render of a radar satellite scanning a river town" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"><p class="m cap">How it works: radar from above</p></div><div><img data-dark loading="lazy" decoding="async" width="1000" height="1100" src="images/polaris-lifeline/radar-image.jpg" alt="Satellite radar image of Hay River in false colour: the lake in blue and purple, the land in yellow-green" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0"><p class="m cap">What it sends back: the frozen lake beside town</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What did we try first?</h3><p class="a">Finding the flood itself. I drew shapes around wet and dry land in QGIS, and trained a machine learning model on them. It found less than half of the flooded land I had drawn, and a map of the flood comes too late to warn anyone. So we looked at the ice instead.</p></div></div>
+<div class="v cells pic" style="grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img data-dark loading="lazy" decoding="async" width="1000" height="1100" src="images/polaris-lifeline/radar-image.jpg" alt="Satellite radar image of Hay River in false colour: the lake in blue and purple, the land in yellow-green" style="display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 100%"><p class="m cap">Satellite image</p></div><div><img data-dark loading="lazy" decoding="async" width="1000" height="1100" src="images/polaris-lifeline/radar-flooded.jpg" alt="The same image with large areas marked in red along the river and around the town" style="display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 100%"><p class="m cap">Red is what it marked as flooded</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">How can you see a jam coming?</h3><p class="a">Jammed ice is rough, so it shows up bright on radar. In 2022, the year of the flood, it covered over 90% of the river near town. In 2023, a normal year, it stayed under 77%.</p></div></div>
+<p class="m" style="display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 36px"><span style="display: inline-flex; align-items: center; gap: 10px"><i style="display: block; width: 16px; height: 16px; background: #DE4A26"></i>Jammed ice</span><span style="display: inline-flex; align-items: center; gap: 10px"><i style="display: block; width: 16px; height: 16px; background: #B0CDE2"></i>Smooth ice</span><span style="display: inline-flex; align-items: center; gap: 10px"><i style="display: block; width: 16px; height: 16px; background: #265CBE"></i>Open water</span></p>
+<div class="v cells pic" style="margin-top: 16px; grid-template-columns: repeat(2, minmax(0, 1fr))"><div><img loading="lazy" decoding="async" width="1284" height="1290" src="images/polaris-lifeline/ice-map-2022.webp" alt="Map of Hay River where it meets the lake on May 12, 2022. Almost the whole river is marked as jammed ice"><p class="m cap">May 12, 2022: 91% jammed. The town flooded</p></div><div><img loading="lazy" decoding="async" width="1284" height="1290" src="images/polaris-lifeline/ice-map-2023.webp" alt="The same map on April 28, 2023. The river is a mix of smooth ice, open water and jammed ice"><p class="m cap">April 28, 2023: 44% jammed. No flood</p></div></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">How does an image become a warning?</h3><p class="a">In four steps.</p></div></div>
+<div class="v" style="margin-top: 32px"><table class="tb"><tbody><tr><th scope="row"><b class="nb">1</b>Clean up</th><td>Remove the noise and line the image up with a map</td></tr><tr><th scope="row"><b class="nb">2</b>Read the ice</th><td>Sort the river into jammed ice, smooth ice and open water</td></tr><tr><th scope="row"><b class="nb">3</b>Predict the peak</th><td>A model trained on 46 past springs predicts how high the river will get, from its flow, the lake level and the ice thickness</td></tr><tr><th scope="row"><b class="nb">4</b>Set the risk</th><td>Combine the two. If the radar sees a jam, the risk goes up a level</td></tr></tbody></table></div>
+</div>
+</section>
+<section class="sx tz lilac" aria-label="Results" style="--bg: #D6D0EC">
+<h2 class="h">Results</h2>
+<div class="bar"></div>
+<div class="r">
+<div class="t"><div><h3 class="q">What does it look like?</h3><p class="a">A map you can open on any day since 2021. It shows the ice, the land that could flood, and which buildings and roads are at risk.</p></div></div>
+<div class="v pic"><img loading="lazy" decoding="async" width="2400" height="1500" src="images/polaris-lifeline/app.jpg" alt="The Polaris Lifeline map on May 8, 2022. The panel says High danger, the river is full of jammed ice, and most of the land around the river mouth is marked as likely to flood" style="display: block; width: 100%; box-sizing: border-box; border: 1px solid #101820"><p class="m cap">May 8, 2022, four days before the river peaked. Purple is jammed ice, teal is land that could flood</p></div>
+<p class="a" style="margin-top: 24px"><a href="https://munir-altaher.github.io/hay-river-flood-watch/" target="_blank" rel="noopener" style="color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px">Try the live map →</a></p>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Would it have warned Hay River in 2022?</h3><p class="a">Yes. We replayed that spring one day at a time, using only what was known on each day. It reached high danger 22 days before the river peaked.</p></div></div>
+<div class="v pic" style="margin-top: 40px">
+<div style="position: relative; height: 62px"><p class="m" style="position: absolute; left: 9.59%; bottom: 0; padding: 0 0 12px 10px; border-left: 1px solid #101820"><b>March 8</b><br>First warning</p><p class="m" style="position: absolute; left: 68.49%; bottom: 0; padding: 0 0 12px 10px; border-left: 1px solid #101820"><b>April 20</b><br>High danger</p></div>
+<div role="img" aria-label="Timeline from March 1 to May 12, 2022. No warning until March 8, a warning until April 19, then mostly high danger until the flood on May 12" style="display: flex; height: 64px; border: 1px solid #101820"><i style="display: block; flex: 7 0 0; background: #B9BEC6"></i><i style="display: block; flex: 43 0 0; background: #E8B417"></i><i style="display: block; flex: 3 0 0; background: #D6322B"></i><i style="display: block; flex: 1 0 0; background: #E8B417"></i><i style="display: block; flex: 5 0 0; background: #D6322B"></i><i style="display: block; flex: 1 0 0; background: #E8B417"></i><i style="display: block; flex: 13 0 0; background: #D6322B"></i></div>
+<div style="display: flex; justify-content: space-between; padding-top: 10px"><p class="m">March 1, 2022</p><p class="m" style="text-align: right"><b>May 12</b><br>The river peaks</p></div>
+</div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">Does it work?</h3><p class="a">We tested it on past springs the model had never seen. It caught every flood a week ahead, but about one in three normal springs got a warning too. We chose that on purpose: missing a flood is worse than a false alarm.</p></div></div>
+<div class="v st" style="margin-top: 32px"><table class="tb"><tbody><tr><th scope="row">Catch the floods at Hay River</th><td class="ok">5 of 5</td></tr><tr><th scope="row">Stay quiet in normal springs</th><td class="mid">22 of 32</td></tr><tr><th scope="row">Work on other rivers</th><td class="mid">Predicted, not checked yet</td></tr><tr><th scope="row">Send out live warnings</th><td class="no">Not started</td></tr></tbody></table></div>
+</div>
+<div class="r">
+<div class="t"><div><h3 class="q">What now?</h3><p class="a">Check our predictions for two other rivers against what really happened. Then read every new satellite image automatically and send the warnings straight to the people in charge of emergencies.</p></div></div>
+</div>
+<p class="m" style="padding: 0 0 40px">Made for the Canadian Space Agency and MDA Space hackathon. Contains RADARSAT Constellation Mission data © Government of Canada. RADARSAT is an official mark of the Canadian Space Agency.</p>
+</section>
+</main>
+  </div>
+
+</div>
+
+<!-- The home page, so scrolling past the end of the project carries on into it. -->
+<section class="home" aria-label="Home">
+    <header class="top top--home">
+      <nav class="nav" aria-label="Main">
+        <a class="tk" href="index.html" aria-current="page">HOME</a>
+        <a class="tk" href="air-brakes.html">PROJECTS</a>
+        <a class="tk" href="about.html">ABOUT</a>
+      </nav>
+      <nav class="nav nav--right" aria-label="Contact">
+        <a class="tk" href="https://www.linkedin.com/in/munir-al-taher-a18a45219" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="tk" href="mailto:mn649811@dal.ca">CONTACT</a>
+      </nav>
+    </header>
+
+    <div class="work">
+      <div class="strip">
+
+        <a class="card" href="air-brakes.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Air Brakes</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MATLAB</li>
+                <li class="tag tag--sw">Python</li>
+                <li class="tag tag--sw">Kalman Filters</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #8FB4DD">
+            <video src="images/air-brakes.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="keychain-camera.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Keychain Camera</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Embedded Systems</li>
+                <li class="tag tag--me">Product Design</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #E8D9A0">
+            <video src="images/keychain-camera.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="arctic-leg.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Arctic Leg</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">MuJoCo</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #7D9BD6">
+            <video src="images/arctic-leg.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="fsae-safety-light.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">FSAE Safety Light</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Altium Designer</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #6E6F73">
+            <video src="images/fsae-safety-light.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="polaris-lifeline.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Polaris Lifeline</h2>
+              <span class="card__year">2026</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--sw">Machine Learning</li>
+                <li class="tag tag--sw">QGIS</li>
+            </ul>
+          </div>
+          <div class="card__photo" style="--tint: #2B3A6B">
+            <video src="images/polaris-lifeline.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          </div>
+        </a>
+
+        <a class="card" href="solar-lamp.html">
+          <div class="card__info">
+            <div class="card__row">
+              <h2 class="card__title">Solar Lamp</h2>
+              <span class="card__year">2025</span>
+            </div>
+            <ul class="card__tags" aria-label="Skills">
+                <li class="tag tag--ee">Circuits</li>
+                <li class="tag tag--me">CAD</li>
+            </ul>
+          </div>
+          <div class="card__photo card__photo--studio">
+            <img class="card__product" src="images/solar-lamp.webp" alt="" loading="lazy">
+          </div>
+        </a>
+
+      </div>
+    </div>
+</section>
+
+</body>
+</html>
